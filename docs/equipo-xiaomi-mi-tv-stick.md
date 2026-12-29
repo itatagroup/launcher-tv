@@ -55,6 +55,7 @@ Si tenías otro launcher de terceros u otras apps que no usas, puedes desinstala
 
 | Ajuste | Valor | Para qué |
 |---|---|---|
+| `secure sleep_timeout` | -1 | Que no se duerma solo (29/12/2026): dormido corta el Wi-Fi y no hay cómo despertarlo sin el control. Revertir: `adb shell settings put secure sleep_timeout 1800000` |
 | `global user_experience_enabled` | 0 | Programa de experiencia de usuario (envía datos a Xiaomi) |
 | `secure upload_log_pref` | 0 | Subida de registros |
 | `global send_action_app_error` | 0 | Informes de errores de apps |
